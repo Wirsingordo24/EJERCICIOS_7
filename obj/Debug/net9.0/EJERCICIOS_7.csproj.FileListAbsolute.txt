@@ -1,0 +1,15 @@
+C:\Users\Universidad\Documents\UNiversidad\Programación II Modelos de Programación\EJERCICIOS_7\bin\Debug\net9.0\EJERCICIOS_7.exe
+C:\Users\Universidad\Documents\UNiversidad\Programación II Modelos de Programación\EJERCICIOS_7\bin\Debug\net9.0\EJERCICIOS_7.deps.json
+C:\Users\Universidad\Documents\UNiversidad\Programación II Modelos de Programación\EJERCICIOS_7\bin\Debug\net9.0\EJERCICIOS_7.runtimeconfig.json
+C:\Users\Universidad\Documents\UNiversidad\Programación II Modelos de Programación\EJERCICIOS_7\bin\Debug\net9.0\EJERCICIOS_7.dll
+C:\Users\Universidad\Documents\UNiversidad\Programación II Modelos de Programación\EJERCICIOS_7\bin\Debug\net9.0\EJERCICIOS_7.pdb
+C:\Users\Universidad\Documents\UNiversidad\Programación II Modelos de Programación\EJERCICIOS_7\obj\Debug\net9.0\EJERCICIOS_7.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Universidad\Documents\UNiversidad\Programación II Modelos de Programación\EJERCICIOS_7\obj\Debug\net9.0\EJERCICIOS_7.AssemblyInfoInputs.cache
+C:\Users\Universidad\Documents\UNiversidad\Programación II Modelos de Programación\EJERCICIOS_7\obj\Debug\net9.0\EJERCICIOS_7.AssemblyInfo.cs
+C:\Users\Universidad\Documents\UNiversidad\Programación II Modelos de Programación\EJERCICIOS_7\obj\Debug\net9.0\EJERCICIOS_7.csproj.CoreCompileInputs.cache
+C:\Users\Universidad\Documents\UNiversidad\Programación II Modelos de Programación\EJERCICIOS_7\obj\Debug\net9.0\EJERCICIOS_7.sourcelink.json
+C:\Users\Universidad\Documents\UNiversidad\Programación II Modelos de Programación\EJERCICIOS_7\obj\Debug\net9.0\EJERCICIOS_7.dll
+C:\Users\Universidad\Documents\UNiversidad\Programación II Modelos de Programación\EJERCICIOS_7\obj\Debug\net9.0\refint\EJERCICIOS_7.dll
+C:\Users\Universidad\Documents\UNiversidad\Programación II Modelos de Programación\EJERCICIOS_7\obj\Debug\net9.0\EJERCICIOS_7.pdb
+C:\Users\Universidad\Documents\UNiversidad\Programación II Modelos de Programación\EJERCICIOS_7\obj\Debug\net9.0\EJERCICIOS_7.genruntimeconfig.cache
+C:\Users\Universidad\Documents\UNiversidad\Programación II Modelos de Programación\EJERCICIOS_7\obj\Debug\net9.0\ref\EJERCICIOS_7.dll
